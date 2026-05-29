@@ -1,4 +1,6 @@
-# Information Theory and SQL Labs
+# lab_sources
+
+The code source of labs.
 
 This repository contains coursework code and reports for information theory experiments and database SQL labs.
 
