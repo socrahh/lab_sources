@@ -1,0 +1,19 @@
+# OS/editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# MATLAB generated files
+*.asv
+*.mex*
+*.slxc
+*.fig
+*.mat
+*.mlx~
+
+# SQL Server Management Studio local files
+*.suo
+*.user
+*.tmp
